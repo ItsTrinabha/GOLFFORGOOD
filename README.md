@@ -264,7 +264,7 @@ We prepared the project for:
 | Payments | Stripe Checkout + Stripe Webhooks |
 | Email | Nodemailer |
 | Forms | react-hook-form |
-| Deployment | Vercel + Render |
+| Deployment | Vercel |
 
 ---
 
